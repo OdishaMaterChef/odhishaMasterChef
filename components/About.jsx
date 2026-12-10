@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { site } from "@/lib/site";
+import { registerUrl, site } from "@/lib/site";
 import { Chakra, PatternBand } from "./Decor";
 import { CalendarIcon, ChefHatIcon, MapPinIcon, TrophyIcon, UsersIcon, UtensilsIcon } from "./Icons";
 
@@ -135,6 +135,13 @@ export default function About() {
               <p className="mt-1 text-base text-ink/75 sm:text-lg">({site.auditionFeeNote})</p>
             </Row>
           </div>
+
+          <a
+            href={registerUrl}
+            className="btn-shine mt-8 inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-b from-maroon-light to-maroon px-7 py-3.5 text-base font-semibold text-white shadow-lg shadow-maroon/30 transition hover:-translate-y-0.5 hover:to-maroon-dark"
+          >
+            Fill the Registration Form
+          </a>
         </div>
       </div>
 

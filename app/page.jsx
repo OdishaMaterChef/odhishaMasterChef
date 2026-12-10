@@ -10,6 +10,7 @@ import Gallery from "@/components/Gallery";
 import Cta from "@/components/Cta";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import AuditionPopup from "@/components/AuditionPopup";
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
       </main>
       <Footer />
       <ScrollReveal />
+      <AuditionPopup />
     </>
   );
 }

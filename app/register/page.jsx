@@ -24,7 +24,7 @@ export default function RegisterPage() {
         {/* Green banner */}
         <section className="relative overflow-hidden bg-gradient-to-b from-forest to-forest-dark text-center">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(242,201,76,0.16),transparent_55%)]" />
-          <div className="site-container relative pt-8 pb-20 sm:pt-10 sm:pb-24">
+          <div className="site-container relative pt-5 pb-12 sm:pt-10 sm:pb-24">
             <Image
               src="/images/logo-gold.webp"
               alt=""
@@ -33,20 +33,20 @@ export default function RegisterPage() {
               quality={90}
               sizes="176px"
               priority
-              className="mx-auto mb-4 h-auto w-36 drop-shadow-[0_6px_14px_rgba(0,0,0,0.35)] sm:w-44"
+              className="mx-auto mb-3 h-auto w-24 drop-shadow-[0_6px_14px_rgba(0,0,0,0.35)] sm:mb-4 sm:w-44"
             />
             <p className="flex items-center justify-center gap-3 text-xs font-semibold tracking-[0.3em] text-gold-light uppercase sm:text-sm">
               <span className="h-px w-8 bg-gold-light/70 sm:w-14" /> Cook • Create • Compete
               <span className="h-px w-8 bg-gold-light/70 sm:w-14" />
             </p>
-            <h1 className="mt-4 font-display text-4xl leading-tight font-bold text-paper sm:text-5xl lg:text-6xl">
+            <h1 className="mt-3 font-display text-[2rem] leading-tight font-bold text-paper sm:mt-4 sm:text-5xl lg:text-6xl">
               Ready to take <span className="shimmer-gold text-gold-light italic">the heat?</span>
             </h1>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-paper/85 sm:text-lg">
+            <p className="mx-auto mt-4 hidden max-w-2xl text-base leading-relaxed text-paper/85 sm:block sm:text-lg">
               Showcase your creativity, skill and passion for food. Complete the form with your details and tell us what
               makes your cooking unique.
             </p>
-            <p className="mt-6 inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-full border-2 border-gold-light/70 bg-white/5 px-6 py-2.5 text-sm font-semibold text-gold-light sm:text-base">
+            <p className="mt-4 inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 rounded-full border-2 border-gold-light/70 bg-white/5 px-5 py-2 text-[13px] sm:mt-6 sm:px-6 sm:py-2.5 font-semibold text-gold-light sm:text-base">
               <span className="inline-flex items-center gap-2">
                 <CalendarIcon className="h-5 w-5" /> {site.auditionDateFull}
               </span>
@@ -62,9 +62,9 @@ export default function RegisterPage() {
           </svg>
         </section>
 
-        <section className="site-container grid gap-8 pt-10 pb-20 lg:grid-cols-[22rem_1fr] lg:gap-10">
+        <section className="site-container grid gap-8 pt-6 pb-20 sm:pt-10 lg:grid-cols-[22rem_1fr] lg:gap-10">
           {/* Info column */}
-          <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
+          <aside className="order-2 space-y-5 lg:order-1 lg:sticky lg:top-28 lg:self-start">
             {steps.map(({ no, icon: Icon, title, text }) => (
               <div key={no} className="flex gap-4 rounded-2xl border border-gold/35 bg-paper p-5 shadow-sm">
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-b from-forest-light to-forest-dark text-gold-light">
@@ -110,7 +110,7 @@ export default function RegisterPage() {
           </aside>
 
           {/* Form card */}
-          <div className="rounded-2xl border-2 border-gold-light/60 bg-paper p-4 shadow-[0_24px_50px_-24px_rgba(31,74,51,0.45)] sm:rounded-3xl sm:p-8 lg:p-10">
+          <div id="form" className="order-1 scroll-mt-20 lg:order-2 lg:scroll-mt-28 rounded-2xl border-2 border-gold-light/60 bg-paper p-4 shadow-[0_24px_50px_-24px_rgba(31,74,51,0.45)] sm:rounded-3xl sm:p-8 lg:p-10">
             <h2 className="font-display text-[1.7rem] leading-tight font-bold text-ink sm:text-4xl">
               Participant <span className="text-maroon">registration</span>
             </h2>

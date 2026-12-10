@@ -82,7 +82,7 @@ export default function Hero() {
 
       {/* Hero photo: fills the space left under the text on phones/tablets (only the visible
           image is fetched at full size: the other one's `sizes` resolves to 1px) */}
-      <div className="relative min-h-52 flex-1 lg:min-h-0">
+      <div className="relative min-h-52 flex-1 overflow-hidden lg:min-h-0">
         {/* phones/tablets: portrait 4:5 photo (chef, temple and food stacked) */}
         <Image
           src="/images/hero-mobile.webp"
@@ -106,7 +106,7 @@ export default function Hero() {
         {/* desktop: soft cream wash on the left so the text stays readable */}
         <div className="absolute inset-y-0 left-0 hidden w-1/2 bg-gradient-to-r from-cream/80 via-cream/40 to-transparent lg:block" />
         {/* mobile: blend the top edge into the page */}
-        <div className="absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-cream to-transparent lg:hidden" />
+        <div className="absolute inset-x-0 -top-px h-16 bg-gradient-to-b from-cream via-cream/60 to-transparent lg:hidden" />
         {/* Odia textile zigzag fading out from the bottom-left corner */}
         <div
           aria-hidden="true"
