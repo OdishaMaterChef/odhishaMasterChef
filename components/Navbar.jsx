@@ -154,7 +154,7 @@ export default function Navbar() {
             Odisha <span className="text-maroon italic">Master Chef</span>
           </p>
           <p className="mt-2 inline-flex items-center gap-2 rounded-full border border-gold/50 bg-white/80 px-3 py-1 text-xs font-semibold tracking-wide text-maroon">
-            <CalendarIcon className="h-4 w-4" /> Audition · {site.auditionDateFull}
+            <CalendarIcon className="h-4 w-4" /> {site.auditionDate} · {site.auditionTime}
           </p>
         </div>
 

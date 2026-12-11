@@ -112,6 +112,7 @@ export default function About() {
               <p className="text-xl font-bold text-ink sm:text-2xl">
                 Audition:<Pill>{site.auditionDate}</Pill>
               </p>
+              <p className="mt-1 text-base text-ink/75 sm:text-lg">Timing: {site.auditionTime}</p>
             </Row>
             <Connector />
             <Row icon={MapPinIcon}>

@@ -48,9 +48,15 @@ export default function Founder() {
 
         {/* Text, with a gold vertical divider on desktop */}
         <div className="relative md:border-l-2 md:border-gold/70 md:pl-10 lg:pl-14">
-          <p className="flex items-center gap-4 text-xs font-semibold tracking-[0.35em] text-maroon uppercase sm:text-sm">
-            <span className="h-px w-12 bg-gold" /> Meet the founder <span className="h-px w-12 bg-gold" />
-          </p>
+          {/* chef hat centred above the eyebrow, same as the President section */}
+          <div className="flex justify-center md:justify-start">
+            <div className="inline-flex flex-col items-center">
+              <ChefHatIcon className="h-11 w-11 text-gold" strokeWidth={1.5} />
+              <p className="mt-2 flex items-center gap-4 text-xs font-semibold tracking-[0.35em] text-maroon uppercase sm:text-sm">
+                <span className="h-px w-12 bg-gold" /> Meet the founder <span className="h-px w-12 bg-gold" />
+              </p>
+            </div>
+          </div>
           <h2 className="mt-3 font-display text-6xl leading-none font-bold text-ink sm:text-7xl xl:text-8xl">
             Chef{" "}
             <span className="relative inline-block text-maroon">

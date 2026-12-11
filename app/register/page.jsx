@@ -5,9 +5,26 @@ import RegistrationForm from "@/components/RegistrationForm";
 import { site } from "@/lib/site";
 import { CalendarIcon, ChefHatIcon, MapPinIcon, PhoneIcon, StarIcon, UsersIcon, WhatsappIcon } from "@/components/Icons";
 
+const registerTitle = `Register | Odisha Master Chef ${site.edition}`;
+const registerShareDescription =
+  "Audition registrations are open! Free audition on 15 December, 9 AM – 12 PM at Mandi Darbar 2.0, Bhubaneswar. Fill the form now.";
+
+// Share image comes from app/register/opengraph-image.jpg (+ .alt.txt).
 export const metadata = {
-  title: `Register | Odisha Master Chef ${site.edition}`,
+  title: registerTitle,
   description: "Register for the Odisha Master Chef 2026 audition at Mandi Darbar 2.0, Bhubaneswar.",
+  openGraph: {
+    title: registerTitle,
+    description: registerShareDescription,
+    siteName: "Odisha Master Chef",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: registerTitle,
+    description: registerShareDescription,
+  },
 };
 
 const steps = [
@@ -48,7 +65,7 @@ export default function RegisterPage() {
             </p>
             <p className="mt-4 inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 rounded-full border-2 border-gold-light/70 bg-white/5 px-5 py-2 text-[13px] sm:mt-6 sm:px-6 sm:py-2.5 font-semibold text-gold-light sm:text-base">
               <span className="inline-flex items-center gap-2">
-                <CalendarIcon className="h-5 w-5" /> {site.auditionDateFull}
+                <CalendarIcon className="h-5 w-5" /> {site.auditionDateFull} · {site.auditionTime}
               </span>
               <span aria-hidden="true" className="hidden h-5 w-px bg-gold-light/50 sm:block" />
               <span className="inline-flex items-center gap-2">
@@ -82,7 +99,7 @@ export default function RegisterPage() {
               <p className="relative font-display text-2xl font-bold">Need help?</p>
               <ul className="relative mt-3 space-y-3 text-sm text-white/90">
                 <li className="flex gap-3">
-                  <CalendarIcon className="h-5 w-5 shrink-0 text-gold-light" /> Audition: {site.auditionDateFull}
+                  <CalendarIcon className="h-5 w-5 shrink-0 text-gold-light" /> Audition: {site.auditionDateFull}, {site.auditionTime}
                 </li>
                 <li className="flex gap-3">
                   <MapPinIcon className="h-5 w-5 shrink-0 text-gold-light" />

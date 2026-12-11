@@ -253,7 +253,7 @@ export default function RegistrationForm() {
       "",
       divider,
       "✅ I confirm the above details are accurate.",
-      `📅 Audition: ${site.auditionDateFull} · ${site.venue}, Bhubaneswar`,
+      `📅 Audition: ${site.auditionDateFull}, ${site.auditionTime} · ${site.venue}, Bhubaneswar`,
     ];
 
     const url = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(lines.join("\n"))}`;

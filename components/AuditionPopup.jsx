@@ -105,6 +105,7 @@ export default function AuditionPopup() {
                 Audition:{" "}
                 <span className="ml-1 inline-block rounded-md bg-gradient-to-b from-maroon-light to-maroon px-2 py-0.5 text-white">{site.auditionDate}</span>
               </p>
+              <p className="mt-0.5 text-[13px] text-ink/70 sm:text-sm">Timing: {site.auditionTime}</p>
             </Row>
             <Row icon={MapPinIcon}>
               <p className="text-base leading-tight font-bold sm:text-lg">
