@@ -5,7 +5,7 @@ import About from "@/components/About";
 import Categories from "@/components/Categories";
 import Founder from "@/components/Founder";
 import President from "@/components/President";
-import Editor from "@/components/Editor";
+import GeneralSecretary from "@/components/GeneralSecretary";
 import Awards from "@/components/Awards";
 import Gallery from "@/components/Gallery";
 import Cta from "@/components/Cta";
@@ -24,7 +24,7 @@ export default function Home() {
         <Categories />
         <Founder />
         <President />
-        <Editor />
+        <GeneralSecretary />
         <Awards />
         <Gallery />
         <Cta />
