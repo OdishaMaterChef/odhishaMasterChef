@@ -12,10 +12,16 @@ import Cta from "@/components/Cta";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import AuditionPopup from "@/components/AuditionPopup";
+import { homeJsonLd, toJsonLd } from "@/lib/seo";
+
+export const metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: toJsonLd(homeJsonLd()) }} />
       <Navbar />
       <main className="paper-bg">
         <Hero />

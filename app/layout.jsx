@@ -1,6 +1,7 @@
 import { Playfair_Display, Poppins } from "next/font/google";
 import "./globals.css";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import { seoKeywords, siteUrl } from "@/lib/seo";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -17,29 +18,36 @@ const poppins = Poppins({
   display: "swap",
 });
 
-// Absolute base for share links (og:image etc.). Set SITE_URL=https://www.yourdomain.com
-// in Vercel once the domain is live; until then Vercel's production domain is used.
-const siteUrl =
-  process.env.SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000");
-
 const shareTitle = "Odisha Master Chef 2026 | The Ultimate Kitchen Battle";
 const shareDescription =
   "Free audition on 15 December, 9 AM – 12 PM at Mandi Darbar 2.0, IIIT Square, Bhubaneswar. Register now!";
 
+// Optional Google Search Console code (server env, not secret): GOOGLE_SITE_VERIFICATION=xxxx
+const googleVerification = process.env.GOOGLE_SITE_VERIFICATION;
+
 // The share image comes from app/opengraph-image.jpg (+ .alt.txt), so it is not listed here.
+// Canonical URLs are set per page (app/page.jsx, app/register/page.jsx).
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: shareTitle,
   description:
-    "Odisha Master Chef 2026, presented by Mandi Darbar 2.0. A state-level culinary competition celebrating Odia cuisine. Free audition on December 15 at Mandi Darbar 2.0, IIIT Square, Bhubaneswar.",
-  keywords: ["Odisha Master Chef", "Odia food", "cooking competition", "Bhubaneswar", "Mandi Darbar", "Chef Firoz"],
+    "Odisha Master Chef 2026, presented by Mandi Darbar 2.0. A state-level cooking competition celebrating Odia cuisine. Free audition on 15 December, 9 AM – 12 PM at Mandi Darbar 2.0, IIIT Square, Bhubaneswar.",
+  keywords: seoKeywords,
   applicationName: "Odisha Master Chef",
+  authors: [{ name: "Odisha Master Chef" }],
+  creator: "Odisha Master Chef",
+  publisher: "Mandi Darbar 2.0",
+  category: "food",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
+  },
+  ...(googleVerification && { verification: { google: googleVerification } }),
   openGraph: {
     title: shareTitle,
     description: shareDescription,
+    url: "/",
     siteName: "Odisha Master Chef",
     locale: "en_IN",
     type: "website",
@@ -51,9 +59,13 @@ export const metadata = {
   },
 };
 
+export const viewport = {
+  themeColor: "#7d1518",
+};
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${playfair.variable} ${poppins.variable}`}>
+    <html lang="en-IN" className={`${playfair.variable} ${poppins.variable}`}>
       <body className="font-sans antialiased">
         {children}
         <WhatsAppFloat />

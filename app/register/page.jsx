@@ -12,10 +12,13 @@ const registerShareDescription =
 // Share image comes from app/register/opengraph-image.jpg (+ .alt.txt).
 export const metadata = {
   title: registerTitle,
-  description: "Register for the Odisha Master Chef 2026 audition at Mandi Darbar 2.0, Bhubaneswar.",
+  description:
+    "Register for the free Odisha Master Chef 2026 audition on 15 December, 9 AM – 12 PM at Mandi Darbar 2.0, IIIT Square, Bhubaneswar.",
+  alternates: { canonical: "/register" },
   openGraph: {
     title: registerTitle,
     description: registerShareDescription,
+    url: "/register",
     siteName: "Odisha Master Chef",
     locale: "en_IN",
     type: "website",
